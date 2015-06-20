@@ -1,3 +1,3 @@
 # Yue's Various Notes
 
-## Arch Linux
+## [ArchLinux](https://github.com/yue-l/various-notes/wiki/Arch-Linux)
