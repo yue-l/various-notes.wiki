@@ -3,3 +3,9 @@ Sometimes, it could be confusing for new "Archers" to check which Display Manage
 
 `loginctl` to obtain the session, then
 `loginctl show-session $sessionId` to see the current DM.
+
+
+#####How to change my theme for Display Manager
+For lxdm, theme setting can be changed under. Be aware of the required theme to be installed before changes made.
+
+`/etc/lxdm/lxdm.conf`
