@@ -1,3 +1,8 @@
 ####Emacs Learning Notes
 
 I think, maybe I've had a lot of gain from by writing logs in my final year project at AUT. I want to try the things I'm learning in such a way. Hopefully, few months later, I can make a better decision. Thx
+
+
+######June 24, 2015
+
+For Emacs, I found this quite challenging as I have many commands to memorize. I need to use my muscle memory to help me on learning these things. So far, I figured, maybe I can stick with arrow keys for page navigations. I know some C-v & M-v to go to next/previous pages. C-k for kill (cut) a line, C-y for paste a line. C-x o for switching between opened split windows. I tried to indent my previous work; <tab> is no longer my friend anymore. I must get used to the new way to indentation.
