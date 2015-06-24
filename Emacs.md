@@ -6,3 +6,7 @@ I think, maybe I've had a lot of gain from by writing logs in my final year proj
 ######June 24, 2015
 
 For Emacs, I found this quite challenging as I have many commands to memorize. I need to use my muscle memory to help me on learning these things. So far, I figured, maybe I can stick with arrow keys for page navigations. I know some C-v & M-v to go to next/previous pages. C-k for kill (cut) a line, C-y for paste a line. C-x o for switching between opened split windows. I tried to indent my previous work; <tab> is no longer my friend anymore. I must get used to the new way to indentation.
+
+######June 25, 2015
+
+I found to be on the right track as I could use Emacs to perform some work for my Tex. I also noticed some macros that I need to know for programming e.g. linum-mode for adding the line number, and different modes are very interesting.. Emacs definitely worth learning. I chose Emacs as I may not develop large Java or MS projects yet.
