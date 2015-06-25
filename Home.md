@@ -1,5 +1,5 @@
 # Yue's Various Notes
 
-## [Linux](https://github.com/yue-l/various-notes/wiki/Arch-Linux)
+## [Linux](https://github.com/yue-l/various-notes/wiki/Linux)
 
 ## [Emacs](https://github.com/yue-l/various-notes/wiki/Emacs)
