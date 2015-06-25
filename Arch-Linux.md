@@ -9,3 +9,6 @@ Sometimes, it could be confusing for new "Archers" to check which Display Manage
 For lxdm, theme setting can be changed under. Be aware of the required theme to be installed before changes made.
 
 `/etc/lxdm/lxdm.conf`
+
+#####Missing optical drive
+On one of my old machines, the optical drive was missing. I tried different optical drives, and systems. It turned out, I might have made some changes in the bios settings. For HP Probook 6550b, I reset bios setting to its original state. Then optical drive is detected by the system.. I tried Manjaro & Mint 14.
