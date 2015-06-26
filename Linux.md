@@ -12,3 +12,7 @@ For lxdm, theme setting can be changed under. Be aware of the required theme to 
 
 #####Missing optical drive
 On one of my old machines, the optical drive was missing. I tried different optical drives, and systems. It turned out, I might have made some changes in the bios settings. For HP Probook 6550b, I reset bios setting to its original state. Then optical drive is detected by the system.. I tried Manjaro & Mint 14.
+
+
+#####Fixing ibus Chinese input method
+I have tried different ways. I might miss some packages when installing ibus. So I installed all the ibus packages. input methods start working.
