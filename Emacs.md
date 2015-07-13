@@ -16,3 +16,11 @@ I found to be on the right track as I could use Emacs to perform some work for m
 Hmmm I think I made some significant progress on learning GNU Emacs. I made some configuration on the theme and I can use some commands fluently. I use the new configuration to do some rework on my project portfolio layout. It seems working atm.
 
 One bad thing, I used different modes. html sgml nxml are quite different. I also found some errors I had in my previous work. Sometimes, I forget to close tags.
+
+######July 13, 2015
+
+I have been practicing Emacs for a bit of time now. I think it is very good for configure "the way that I wanted it to be".
+
+This took time learning tho. I found some fun of it.. Ohhh, I think I am crazy. haha
+
+I made a little samba sharing network at home. with least security, I found it helps me to do some server deployment on distant devices though. I may need to think about security later.
