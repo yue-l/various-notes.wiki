@@ -17,5 +17,9 @@ On one of my old machines, the optical drive was missing. I tried different opti
 #####Fixing ibus Chinese input method
 I have tried different ways. I might miss some packages when installing ibus. So I installed all the ibus packages. input methods start working.
 
-#####Linux modes
+#####Linux ttys
 I came up with this question: What are the differences between tty2, tty6 and gui?? I remember I sometimes tried key binding ctrl + alt + F2/6/7. They give me different interfaces.
+
+#####Better Explanation About /bin /sbin /usr/bin /usr/sbin etc.
+- /bin  For binaries usable before the /usr partition is mounted. This is used for trivial binaries used in the very early boot stage or ones that you need to have available in booting single-user mode. Think of binaries like cat, ls, etc
+- /sbin Same, but for scripts with superuser (root) privileges required.
