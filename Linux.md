@@ -25,3 +25,6 @@ I came up with this question: What are the differences between tty2, tty6 and gu
 - /sbin Same, but for scripts with superuser (root) privileges required.
 - /usr/bin Same as first, but for general system-wide binaries.
 - /usr/sbin Same as above, but for scripts with superuser (root) privileges required.
+
+#####Sudoer
+There may be a problem for fresh linux installation w/ sudo command. sudo accepts both average users and root. should be able to fix it in /etc/sudoer
