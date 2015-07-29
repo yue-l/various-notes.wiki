@@ -24,3 +24,7 @@ I have been practicing Emacs for a bit of time now. I think it is very good for 
 This took time learning tho. I found some fun of it.. Ohhh, I think I am crazy. haha
 
 I made a little samba sharing network at home. with least security, I found it helps me to do some server deployment on distant devices though. I may need to think about security later.
+
+######July 29, 2015
+
+Think I still need to learn something about what to do with indentation. As a fundamental command, I must learn how to to indent and dedent. Hopefully, I will get along.
