@@ -28,3 +28,4 @@ I came up with this question: What are the differences between tty2, tty6 and gu
 
 #####Sudoer
 There may be a problem for fresh linux installation w/ sudo command. sudo accepts both average users and root. should be able to fix it in /etc/sudoers
+[Take Control of Your Linux](https://www.garron.me/en/linux/visudo-command-sudoers-file-sudo-default-editor.html)
