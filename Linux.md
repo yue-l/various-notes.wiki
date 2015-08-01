@@ -32,3 +32,19 @@ There may be a problem for fresh linux installation w/ sudo command. sudo accept
 sudoer file is the output file. The safe way is to invoke ```visudo```, and add line ```Defaults rootpw```
 
 [Take Control of Your Linux](https://www.garron.me/en/linux/visudo-command-sudoers-file-sudo-default-editor.html)
+
+##### Arch AUR repository
+```
+$ pacman -Ss base-devel  # check whether the package is installed
+$ sudo pacman -S base-devel   # install if necessary
+$ mkdir -p ~/temp/AUR/ && cd ~/temp/AUR/$ wget https://aur.archlinux.org/packages/pa/package-query/package-query.tar.gz  # download source tarball
+$ tar xfz package-query.tar.gz  # unpack tarball
+$ cd package-query
+$ makepkg  # create package from source
+$ sudo pacman -U package-query*.pkg.tar.xz  # install package - need root privileges
+$ wget https://aur.archlinux.org/packages/ya/yaourt/yaourt.tar.gz
+$ tar xzf yaourt.tar.gz
+$ cd yaourt
+$ makepkg
+$ sudo pacman -U yaourt*.pkg.tar.xz
+```
