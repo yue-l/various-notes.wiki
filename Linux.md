@@ -48,3 +48,7 @@ $ cd yaourt
 $ makepkg
 $ sudo pacman -U yaourt*.pkg.tar.xz
 ```
+##### Media Player
+bomi
+##### Music Player
+audacious
