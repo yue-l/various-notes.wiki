@@ -63,3 +63,6 @@ Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is 
 4. Open GParted, format the target partition into ntfs, and set the partition with boot flag.
 5. Back to Unetbootin, write Windows image onto the corresponding partition (the one was fat32, now has become ntfs, Unetbootin does not care)
 5. Wait till finish, try to boot into Windows 7
+
+##### LXDM Customization
+LXDM is the easiest Display Manager to work on. [Previous note](#####Better Explanation About /bin /sbin /usr/bin /usr/sbin etc.)
