@@ -56,9 +56,10 @@ $ sudo pacman -U yaourt*.pkg.tar.xz
 Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is a workaround.
 
 1. Plug in usb drive.
-  * If usb drive in fat32, go to step 2.
-  * Else open GParted, and convert usb drive's file system into f32.
-2. Open Unetbootin, and make sure the target partition is available (DO NOT CLOSE Unetbootin OR WRITE IMAGE onto USB partition!).
-3. Open GParted, format the target partition into ntfs.
-4. Back to Unetbootin, write Windows image onto the corresponding partition (the one was fat32, now has become ntfs, Unetbootin does not care)
+  * If usb drive in logical partition and fat32 and partition flag on lba and boot, go to step 3.
+  * Else open GParted, and convert usb drive's as logical partition and the file system into fat32.
+2. Change the logical partition on lba flag.
+3. Open Unetbootin, and make sure the target partition is available (DO NOT CLOSE Unetbootin OR WRITE IMAGE onto USB partition!).
+4. Open GParted, format the target partition into ntfs, and set the partition with boot flag.
+5. Back to Unetbootin, write Windows image onto the corresponding partition (the one was fat32, now has become ntfs, Unetbootin does not care)
 5. Wait till finish, try to boot into Windows 7
