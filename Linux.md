@@ -65,4 +65,6 @@ Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is 
 5. Wait till finish, try to boot into Windows 7
 
 ##### LXDM Customization
-LXDM is the easiest Display Manager to work on. [Previous note](#missing-optical-drive)
+LXDM is the easiest Display Manager to work on. In default, LXDM resource files are located under /usr/share (so that users can share the common item) [Previous note](#better-explanation-about-bin-sbin-usrbin-usrsbin-etc). LXDM configuration files are located under /etc/lxdm/
+
+The best way is to modify the code via a text editor
