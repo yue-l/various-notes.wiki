@@ -65,4 +65,4 @@ Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is 
 5. Wait till finish, try to boot into Windows 7
 
 ##### LXDM Customization
-LXDM is the easiest Display Manager to work on. [Previous note](#####Better Explanation About /bin /sbin /usr/bin /usr/sbin etc.)
+LXDM is the easiest Display Manager to work on. [Previous note](#missing-optical-drive)
