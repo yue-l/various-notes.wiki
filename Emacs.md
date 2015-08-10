@@ -28,3 +28,7 @@ I made a little samba sharing network at home. with least security, I found it h
 ######July 29, 2015
 
 Think I still need to learn something about what to do with indentation. As a fundamental command, I must learn how to to indent and dedent. Hopefully, I will get along.
+
+###### August 11, 2015
+
+So Tex mode works great with flyspell-mode. It would be awesome to catch any spelling errors on the fly.
