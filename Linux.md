@@ -56,7 +56,7 @@ $ sudo pacman -U yaourt*.pkg.tar.xz
 Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is a workaround.
 
 1. Plug in usb drive.
-  * If usb drive in ntfs, go to step 2.
+  * If usb drive in fat32, go to step 2.
   * Else open GParted, and convert usb drive's file system into f32.
 2. Open Unetbootin, and make sure the target partition is available (DO NOT CLOSE Unetbootin OR WRITE IMAGE onto USB partition!).
 3. Open GParted, format the target partition into ntfs.
