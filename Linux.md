@@ -49,6 +49,16 @@ $ makepkg
 $ sudo pacman -U yaourt*.pkg.tar.xz
 ```
 ##### Media Player
-bomi
-##### Music Player
-audacious
+- Bomi, a small but amazing app for all kinds of media.
+- Audacious, a music player w/o unwanted extra functions.
+
+##### Unetbootin with Windows 7 images
+Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is a workaround.
+
+1. Plug in usb drive.
+  * If usb drive in ntfs, go to step 2.
+  * Else open GParted, and convert usb drive's file system into f32.
+2. Open Unetbootin, and make sure the target partition is available (DO NOT CLOSE Unetbootin OR WRITE IMAGE onto USB partition!).
+3. Open GParted, format the target partition into ntfs.
+4. Back to Unetbootin, write Windows image onto the corresponding partition (the one was fat32, now has become ntfs, Unetbootin does not care)
+5. Wait till finish, try to boot into Windows 7
