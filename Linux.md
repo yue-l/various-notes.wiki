@@ -68,3 +68,15 @@ Unetbootin works with most Linux distros; it seems not ntfs compatible. Here is 
 LXDM is the easiest Display Manager to work on. In default, LXDM resource files are located under /usr/share (so that users can share the common item) [Previous note](#better-explanation-about-bin-sbin-usrbin-usrsbin-etc). LXDM configuration files are located under /etc/lxdm/
 
 The best way is to modify the code via a text editor
+
+##### Mounting via terminal
+So it is important to understand how to mount a different partitions in terminal environment. Just in case, one day we need to run Linux server from command prompt. Try this:
+```
+fdisk -l #for listing all the configured partitions on the disk.
+mount /dev/sd$device_name+number /run/media/$path # then partition will be loaded to the directory
+```
+Umount:
+```
+umount /run/media/$mounted_folder  #this is quite straightforward.
+```
+Be aware: you may want to create a folder first, then mount the partition into the folder, otherwise the partition may not be detected by the system.
