@@ -80,3 +80,95 @@ Umount:
 umount /run/media/$mounted_folder  #this is quite straightforward.
 ```
 Be aware: you may want to create a folder first, then mount the partition into the folder, otherwise the partition may not be detected by the system.
+
+##### How to set up Apache server
+Install Apache
+```sudo pacman -S apache```
+Open with preferred text editor
+```sudo nano /etc/httpd/conf/httpd.conf```
+Comment out 
+```#LoadModule unique_id_module modules/mod_unique_id.so```
+Restart Apache
+```sudo systemctl restart httpd```
+Branch from HERE:
+if read below message
+```
+httpd: apr_sockaddr_info_get() failed for droplet1
+httpd: Could not reliably determine the server's fully qualified domain name, using 127.0.0.1 for ServerName [DONE]
+```
+Then change host file 
+```sudo nano /etc/hosts``` with ```127.0.0.1       localhost.localdomain   localhost droplet1```
+Now restart Apache
+```sudo systemctl restart httpd```
+Put an index.html file to ```/srv/http/```
+Then access apache server via browser (http://localhost). The default index.html page should load.
+
+Retrieve server IP by issuing command ```curl -s icanhazip.com```
+
+##### Set up MySQL server (MariaDB)
+Install mysql
+```sudo pacman -S mysql```
+Start mysql
+```sudo systemctl start mysqld```
+Finish up
+```sudo mysql_secure_installation```
+Then choose some selections
+```
+By default, a MySQL installation has an anonymous user, allowing anyone
+to log into MySQL without having to have a user account created for
+them.  This is intended only for testing, and to make the installation
+go a bit smoother.  You should remove them before moving into a
+production environment.
+
+Remove anonymous users? [Y/n] y                                            
+ ... Success!
+
+Normally, root should only be allowed to connect from 'localhost'.  This
+ensures that someone cannot guess at the root password from the network.
+
+Disallow root login remotely? [Y/n] y
+... Success!
+
+By default, MySQL comes with a database named 'test' that anyone can
+access.  This is also intended only for testing, and should be removed
+before moving into a production environment.
+
+Remove test database and access to it? [Y/n] y
+ - Dropping test database...
+ ... Success!
+ - Removing privileges on test database...
+ ... Success!
+
+Reloading the privilege tables will ensure that all changes made so far
+will take effect immediately.
+
+Reload privilege tables now? [Y/n] y
+ ... Success!
+
+Cleaning up...
+```
+
+#####Install PHP
+Install PHP
+```sudo pacman -S php php-apache```
+Open file
+```sudo  nano /etc/httpd/conf/httpd.conf```
+Copy and paste below code into the above file
+```
+# Use for PHP 5.x:
+LoadModule php5_module       modules/libphp5.so
+AddHandler php5-script php
+Include conf/extra/php5_module.conf
+```
+Then test PHP by creating .php file
+```
+<?php
+phpinfo();
+?>
+```
+Then restart Apache server
+```
+sudo systemctl restart httpd
+```
+##### enable commands as startup.
+```sudo systemctl enable mysqld httpd```
