@@ -107,7 +107,7 @@ Retrieve server IP by issuing command ```curl -s icanhazip.com```
 
 ##### Set up MySQL server (MariaDB)
 Install mysql
-```sudo pacman -S mysql```
+```sudo pacman -S mariadb libmariadbclient mariadb-clients```
 Start mysql
 ```sudo systemctl start mysqld```
 Finish up
@@ -172,3 +172,11 @@ sudo systemctl restart httpd
 ```
 ##### enable commands as startup.
 ```sudo systemctl enable mysqld httpd```
+
+##### remove Apache MySQL PHP
+```
+sudo systemctl disable mysqld httpd
+sudo pacman -R php php-apache
+sudo pacman -R mariadb-clients libmariadbclient mariadb
+
+```
