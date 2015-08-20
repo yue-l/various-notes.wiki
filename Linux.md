@@ -83,7 +83,7 @@ Be aware: you may want to create a folder first, then mount the partition into t
 
 ##### How to set up Apache server
 Install Apache
-```sudo pacman -S apache```
+```sudo pacman -S lua openssl libxml2 lynx apache```
 Open with preferred text editor
 ```sudo nano /etc/httpd/conf/httpd.conf```
 Comment out 
