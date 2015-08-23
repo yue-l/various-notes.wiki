@@ -180,3 +180,5 @@ sudo pacman -R php php-apache
 sudo pacman -R mariadb-clients libmariadbclient mariadb
 
 ```
+
+##### install nmap
